@@ -64,4 +64,4 @@ Expected output: 75 and 3
   it reaches clockAngle.
 
 ## AI usage
-Claude, for solution suggestions and documentation.
+Claude, for documentation.
