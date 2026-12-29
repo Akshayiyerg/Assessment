@@ -11,12 +11,14 @@
     ],
   },
   "files": [
-    { "kind": "folder", "path": "Assessment", "target-membership": [ "Assessment" ] },
+    { "kind": "folder", "path": "ClockAngle", "target-membership": [ "Assessment" ] },
+    { "kind": "folder", "path": "SeparateFruit", "target-membership": [ "SeparateFruit" ] },
     {
       "kind": "group",
       "name": "Products",
       "children": [
         { "path": "<PRODUCTS>/Assessment", "id": "BA09C4FC30E370D900CF5FE6", "type": "compiled.mach-o.executable", "index": false },
+        { "path": "<PRODUCTS>/SeparateFruit", "id": "BA09C50930E3710400CF5FE6", "type": "compiled.mach-o.executable", "index": false },
       ],
     },
   ],
@@ -25,6 +27,28 @@
       "name": "Assessment",
       "id": "BA09C4FB30E370D900CF5FE6",
       "product": "Products/Assessment",
+      "product-type": "tool",
+      "build-phases": [
+        "compile-sources",
+        "frameworks",
+        {
+          "kind": "copy",
+          "name": "Copy Files",
+          "relative-path": "/usr/share/man/man1/",
+          "scope": "install",
+        },
+      ],
+      "build-settings": {
+        "CODE_SIGN_STYLE": "Automatic",
+        "PRODUCT_NAME": "$(TARGET_NAME)",
+        "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
+        "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
+        "SWIFT_VERSION": "5.0",
+      },
+    }, {
+      "name": "SeparateFruit",
+      "id": "BA09C50830E3710400CF5FE6",
+      "product": "Products/SeparateFruit",
       "product-type": "tool",
       "build-phases": [
         "compile-sources",
