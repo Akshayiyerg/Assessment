@@ -2,6 +2,16 @@
 
 Swift solutions to two problems, built as command line tools.
 
+## Project structure
+
+    Assessment/
+    ├── Assessment.xcodeproj
+    ├── ClockAngle/
+    │   └── main.swift
+    ├── SeparateFruit/
+    │   └── main.swift
+    └── README.md
+
 ## Problems
 
 ### 1. Clock Angle
@@ -20,21 +30,21 @@ apples ("a") before all oranges ("o").
   count the oranges seen and add that count at each apple.
 - Complexity: O(n) time, O(1) extra space
 
-## Requirements
-macOS with Xcode installed
+## Local setup
+Requires macOS with Xcode installed.
 
-## Run in Terminal
-From the project folder:
+### Run in Xcode
+1. Open Assessment.xcodeproj.
+2. Select the ClockAngle or SeparateFruit scheme.
+3. Press Cmd + R, type the input in the console, press Return.
+
+### Run in Terminal
+From the repository's root folder:
 
     echo "3 30" | swift ClockAngle/main.swift
     echo "o a o a" | swift SeparateFruit/main.swift
 
 Expected output: 75 and 3
-
-## Run in Xcode
-1. Open ScreeningAssessment.xcodeproj.
-2. Select the ClockAngle or SeparateFruit scheme.
-3. Press Cmd + R, type the input in the console, press Return.
 
 ## Test cases
 
@@ -54,4 +64,4 @@ Expected output: 75 and 3
   it reaches clockAngle.
 
 ## AI usage
-Claude for documentation.
+Claude, for solution suggestions and documentation.
